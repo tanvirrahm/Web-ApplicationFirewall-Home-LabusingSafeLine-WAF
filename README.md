@@ -11,12 +11,8 @@ ________________________________________
 •	Understand real-world web security concepts
 ________________________________________
 🏗️ Lab Architecture
-Kali Linux (Attacker)
-        ↓
-SafeLine WAF (Defense Layer)
-        ↓
-DVWA (Ubuntu Server - Target)
-📌 (Optional: You can replace this with a diagram from draw.io later)
+<img width="781" height="532" alt="image" src="https://github.com/user-attachments/assets/24c5b527-eccf-48d7-9a4b-d657f06c40e1" />
+
 ________________________________________
 ⚙️ Technologies Used
 •	Kali Linux
@@ -39,7 +35,7 @@ ________________________________________
 🔹 DVWA Setup
 <img width="1208" height="1130" alt="image" src="https://github.com/user-attachments/assets/afc59595-1967-4474-a7ee-5bd60ea850ec" />
 
- ![DVWA Setup](screenshots/dvwa-setup.png)
+
 ________________________________________
 🔹 SQL Injection Attack (Without WAF)
 <img width="1150" height="1042" alt="image" src="https://github.com/user-attachments/assets/6f90bb68-2eb2-4a55-96e7-8a818dc17250" />
@@ -51,12 +47,12 @@ ________________________________________
 🔹 WAF Blocking Attack
 <img width="1165" height="1126" alt="image" src="https://github.com/user-attachments/assets/010d459b-6f4f-4a60-9d06-d1fb57b0321d" />
 
- ![WAF Block](screenshots/waf-block.png)
+ 
 ________________________________________
 🔹 WAF Logs / Dashboard
  <img width="1272" height="1200" alt="image" src="https://github.com/user-attachments/assets/9e6369ca-dd59-447a-b526-14d5d21839c8" />
 
-![WAF Logs](screenshots/waf-logs.png)
+
 ________________________________________
 💥 Attack Demonstration
 SQL Injection Payload Used:
